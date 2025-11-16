@@ -45,4 +45,6 @@ GridSearchCV was used to tune the Random Forest model, resulting in improved per
 ## Files in Repository
 - CarPrice.ipynb  
 - CarPrice_Assignment.csv  
-- README.md  
+- README.md
+## Author
+Elizabeth Raju
